@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/ejercicio9.js" defer></script>
+    <title>tarjeta de presentación</title>
+</head>
+<body>
+    <div class="formulario">
+        <label for="inputNombre">Nombre</label>
+        <input type="text" id="inputNombre" placeholder="Ej. Ana Gómez">
+
+        <label for="inputProfesion">Profesión</label>
+        <input type="text" id="inputProfesion" placeholder="Ej. Desarrolladora Web">
+
+        <label for="inputFoto">URL de la foto</label>
+        <input type="url" id="inputFoto" placeholder="https://ejemplo.com/foto.jpg">
+    </div>
+
+    <!-- Tarjeta de vista previa en vivo -->
+    <div class="tarjeta">
+        <img id="tarjetaFoto" src="https://via.placeholder.com/110?text=Foto" alt="Foto de perfil">
+        <h2 id="tarjetaNombre">Tu nombre</h2>
+        <p id="tarjetaProfesion">Tu profesión</p>
+    </div>
+</body>
+</html>
