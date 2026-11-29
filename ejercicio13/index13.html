@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/ejercicio13.js" defer></script>
+    <title>Galería de imágenes con miniaturas</title>
+</head>
+<body>
+    <div class="visor">
+        <img id="imagenPrincipal" src="https://picsum.photos/id/1018/800/500" alt="Montañas y valle">
+        <h2 id="tituloImagen">Montañas y valle</h2>
+    </div>
+
+    <div class="miniaturas" id="contenedorMiniaturas">
+        <img
+            class="miniatura activa"
+            src="https://picsum.photos/id/1018/800/500"
+            alt="Montañas y valle"
+            data-titulo="Montañas y valle"
+        >
+        <img
+            class="miniatura"
+            src="https://picsum.photos/id/1015/800/500"
+            alt="Río entre cañones"
+            data-titulo="Río entre cañones"
+        >
+        <img
+            class="miniatura"
+            src="https://picsum.photos/id/1043/800/500"
+            alt="Bosque en la niebla"
+            data-titulo="Bosque en la niebla"
+        >
+        <img
+            class="miniatura"
+            src="https://picsum.photos/id/1069/800/500"
+            alt="Medusa en el océano"
+            data-titulo="Medusa en el océano"
+        >
+    </div>
+</body>
+</html>
