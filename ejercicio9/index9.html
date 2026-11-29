@@ -1,28 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/estilo9.css">
     <script src="./js/ejercicio9.js" defer></script>
     <title>tarjeta de presentación</title>
 </head>
-<body>
-    <div class="formulario">
-        <label for="inputNombre">Nombre</label>
-        <input type="text" id="inputNombre" placeholder="Ej. Ana Gómez">
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+<main class="mx-auto grid max-w-4xl gap-6 px-4 py-10 sm:px-6 lg:grid-cols-[1fr_0.9fr] lg:items-start">
+    <section class="formulario rounded-xl bg-white p-6 shadow-sm sm:p-8">
+        <p class="text-sm font-semibold uppercase tracking-wide text-teal-700">Personaliza</p>
+        <h1 class="mt-2 text-3xl font-bold text-slate-900">Tarjeta de presentación</h1>
+        <div class="mt-7 grid gap-5">
+            <div class="grid gap-2">
+                <label for="inputNombre" class="text-sm font-semibold">Nombre</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="text" id="inputNombre" placeholder="Ej. Ana Gómez">
+            </div>
+            <div class="grid gap-2">
+                <label for="inputProfesion" class="text-sm font-semibold">Profesión</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="text" id="inputProfesion" placeholder="Ej. Desarrolladora web">
+            </div>
+            <div class="grid gap-2">
+                <label for="inputFoto" class="text-sm font-semibold">URL de la foto</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="url" id="inputFoto" placeholder="https://ejemplo.com/foto.jpg">
+            </div>
+        </div>
+    </section>
 
-        <label for="inputProfesion">Profesión</label>
-        <input type="text" id="inputProfesion" placeholder="Ej. Desarrolladora Web">
-
-        <label for="inputFoto">URL de la foto</label>
-        <input type="url" id="inputFoto" placeholder="https://ejemplo.com/foto.jpg">
-    </div>
-
-    <!-- Tarjeta de vista previa en vivo -->
-    <div class="tarjeta">
-        <img id="tarjetaFoto" src="https://via.placeholder.com/110?text=Foto" alt="Foto de perfil">
-        <h2 id="tarjetaNombre">Tu nombre</h2>
-        <p id="tarjetaProfesion">Tu profesión</p>
-    </div>
+    <section class="tarjeta rounded-xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8">
+        <p class="mb-5 text-left text-sm font-semibold uppercase tracking-wide text-slate-500">Vista previa</p>
+        <img class="mx-auto h-28 w-28 rounded-full object-cover ring-4 ring-teal-50" id="tarjetaFoto" src="https://picsum.photos/seed/perfil/220/220" alt="Foto de perfil">
+        <h2 id="tarjetaNombre" class="mt-5 text-2xl font-bold text-slate-900">Tu nombre</h2>
+        <p id="tarjetaProfesion" class="mt-1 text-slate-600">Tu profesión</p>
+    </section>
+</main>
 </body>
 </html>

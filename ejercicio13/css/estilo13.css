@@ -1,0 +1,11 @@
+.miniatura {
+	border: 2px solid transparent;
+	opacity: 0.72;
+	transition: border-color 160ms ease, opacity 160ms ease;
+}
+
+.miniatura:hover,
+.miniatura.activa {
+	border-color: #0f766e;
+	opacity: 1;
+}

@@ -1,24 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/estilo10.css">
     <script src="./js/ejercicio10.js" defer></script>
     <title>Semaforo</title>
 </head>
-<body>
-    <div class="semaforo">
-        <div id="luzRoja" class="luz rojo"></div>
-        <div id="luzAmarilla" class="luz amarillo"></div>
-        <div id="luzVerde" class="luz verde"></div>
-    </div>
-
-    <div class="controles">
-        <button id="btnRojo">Rojo</button>
-        <button id="btnAmarillo">Amarillo</button>
-        <button id="btnVerde">Verde</button>
-    </div>
-
-    <p id="estado">Selecciona una luz</p>
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+<main class="mx-auto flex min-h-screen max-w-xl flex-col items-center justify-center px-4 py-10">
+    <section class="w-full rounded-xl bg-white p-6 text-center shadow-sm sm:p-8">
+        <p class="text-sm font-semibold uppercase tracking-wide text-teal-700">Interacción DOM</p>
+        <h1 class="mt-2 text-3xl font-bold text-slate-900">Simulador de semáforo</h1>
+        <div class="semaforo mx-auto mt-7 grid w-fit gap-3 rounded-2xl bg-slate-800 p-4">
+            <div id="luzRoja" class="luz rojo h-14 w-14 rounded-full bg-red-500 opacity-30"></div>
+            <div id="luzAmarilla" class="luz amarillo h-14 w-14 rounded-full bg-amber-400 opacity-30"></div>
+            <div id="luzVerde" class="luz verde h-14 w-14 rounded-full bg-emerald-500 opacity-30"></div>
+        </div>
+        <div class="controles mt-6 flex flex-wrap justify-center gap-2">
+            <button class="rounded-lg bg-red-600 px-4 py-2 font-semibold text-white hover:bg-red-700" id="btnRojo">Rojo</button>
+            <button class="rounded-lg bg-amber-400 px-4 py-2 font-semibold text-slate-900 hover:bg-amber-500" id="btnAmarillo">Amarillo</button>
+            <button class="rounded-lg bg-emerald-600 px-4 py-2 font-semibold text-white hover:bg-emerald-700" id="btnVerde">Verde</button>
+        </div>
+        <p id="estado" class="mt-5 min-h-6 font-semibold text-slate-700" aria-live="polite">Selecciona una luz</p>
+    </section>
+</main>
 </body>
 </html>

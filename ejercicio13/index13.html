@@ -1,42 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/estilo13.css">
     <script src="./js/ejercicio13.js" defer></script>
     <title>Galería de imágenes con miniaturas</title>
 </head>
-<body>
-    <div class="visor">
-        <img id="imagenPrincipal" src="https://picsum.photos/id/1018/800/500" alt="Montañas y valle">
-        <h2 id="tituloImagen">Montañas y valle</h2>
-    </div>
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+<main class="mx-auto max-w-4xl px-4 py-10 sm:px-6">
+    <section class="visor overflow-hidden rounded-xl bg-white shadow-sm">
+        <img class="aspect-video w-full object-cover" id="imagenPrincipal" src="https://picsum.photos/id/1018/1000/620" alt="Montañas y valle">
+        <div class="p-5 sm:p-6">
+            <p class="text-sm font-semibold uppercase tracking-wide text-teal-700">Galería</p>
+            <h1 id="tituloImagen" class="mt-1 text-2xl font-bold text-slate-900">Montañas y valle</h1>
+        </div>
+    </section>
 
-    <div class="miniaturas" id="contenedorMiniaturas">
-        <img
-            class="miniatura activa"
-            src="https://picsum.photos/id/1018/800/500"
-            alt="Montañas y valle"
-            data-titulo="Montañas y valle"
-        >
-        <img
-            class="miniatura"
-            src="https://picsum.photos/id/1015/800/500"
-            alt="Río entre cañones"
-            data-titulo="Río entre cañones"
-        >
-        <img
-            class="miniatura"
-            src="https://picsum.photos/id/1043/800/500"
-            alt="Bosque en la niebla"
-            data-titulo="Bosque en la niebla"
-        >
-        <img
-            class="miniatura"
-            src="https://picsum.photos/id/1069/800/500"
-            alt="Medusa en el océano"
-            data-titulo="Medusa en el océano"
-        >
+    <div class="miniaturas mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4" id="contenedorMiniaturas">
+        <img class="miniatura activa aspect-video w-full cursor-pointer rounded-lg object-cover" src="https://picsum.photos/id/1018/400/250" alt="Montañas y valle" data-titulo="Montañas y valle">
+        <img class="miniatura aspect-video w-full cursor-pointer rounded-lg object-cover" src="https://picsum.photos/id/1015/400/250" alt="Río entre cañones" data-titulo="Río entre cañones">
+        <img class="miniatura aspect-video w-full cursor-pointer rounded-lg object-cover" src="https://picsum.photos/id/1043/400/250" alt="Bosque en la niebla" data-titulo="Bosque en la niebla">
+        <img class="miniatura aspect-video w-full cursor-pointer rounded-lg object-cover" src="https://picsum.photos/id/1069/400/250" alt="Medusa en el océano" data-titulo="Medusa en el océano">
     </div>
+</main>
 </body>
 </html>

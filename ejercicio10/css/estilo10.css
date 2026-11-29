@@ -1,0 +1,19 @@
+.luz {
+	transition: opacity 180ms ease, box-shadow 180ms ease;
+}
+
+.luz.activa {
+	opacity: 1;
+}
+
+.luz.rojo.activa {
+	box-shadow: 0 0 20px rgb(239 68 68 / 65%);
+}
+
+.luz.amarillo.activa {
+	box-shadow: 0 0 20px rgb(251 191 36 / 65%);
+}
+
+.luz.verde.activa {
+	box-shadow: 0 0 20px rgb(16 185 129 / 65%);
+}

@@ -3,19 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/style6.css">
     <script src="ejercio6.js"   defer></script>
     <title>Calculadora de IMC</title>
 </head>
-<body>
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+<main class="mx-auto max-w-lg px-4 py-12 sm:px-6">
+    <section class="rounded-xl bg-white p-6 shadow-sm sm:p-8">
+        <p class="text-sm font-semibold uppercase tracking-wide text-teal-700">Salud</p>
+        <h1 class="mt-2 text-3xl font-bold text-slate-900">Calculadora de IMC</h1>
+        <p class="mt-2 text-sm leading-6 text-slate-600">Ingresa tu peso y estatura para calcular tu índice de masa corporal.</p>
 
-   <label for="peso">Peso en kg</label>
-   <input type="number" id="peso">
-
-   <label for="estatura">Estatura en metros</label>
-   <input type="number" id="estura">
-
-   <button id="btn">Calcular IMC</button>
-
-   <span>Tu peso: <p id="resultado"></p></span>
+        <div class="mt-7 grid gap-5">
+            <div class="grid gap-2">
+                <label for="peso" class="text-sm font-semibold">Peso en kg</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="number" id="peso" min="0" step="any" placeholder="Ej. 68">
+            </div>
+            <div class="grid gap-2">
+                <label for="estura" class="text-sm font-semibold">Estatura en metros</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="number" id="estura" min="0" step="any" placeholder="Ej. 1.70">
+            </div>
+            <button class="rounded-lg bg-teal-700 px-4 py-3 font-semibold text-white hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2" id="btn">Calcular IMC</button>
+            <p id="resultado" class="min-h-12 rounded-lg bg-slate-50 p-4 text-sm leading-6 text-slate-700" aria-live="polite">El resultado aparecerá aquí.</p>
+        </div>
+    </section>
+</main>
 </body>
 </html>

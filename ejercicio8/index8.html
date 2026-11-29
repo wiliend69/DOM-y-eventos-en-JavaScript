@@ -1,18 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/estilo8.css">
     <script src="./js/ejercicio8.js" defer></script>
     <title>lista de compras</title>
 </head>
-<body>
-    <label for="producto">Producto</label>
-    <input type="text" id="producto" placeholder="Ej. Pan">
-    <button id="btnAgregar">Agregar</button>
-
-    <p id="mensaje" style="color: red;"></p>
-
-    <ul id="listaCompras"></ul>
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+<main class="mx-auto max-w-xl px-4 py-12 sm:px-6">
+    <section class="rounded-xl bg-white p-6 shadow-sm sm:p-8">
+        <p class="text-sm font-semibold uppercase tracking-wide text-teal-700">Organización</p>
+        <h1 class="mt-2 text-3xl font-bold text-slate-900">Lista de compras</h1>
+        <div class="mt-7 grid gap-3 sm:grid-cols-[1fr_auto] sm:items-end">
+            <div class="grid gap-2">
+                <label for="producto" class="text-sm font-semibold">Producto</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="text" id="producto" placeholder="Ej. Pan">
+            </div>
+            <button class="rounded-lg bg-teal-700 px-4 py-2.5 font-semibold text-white hover:bg-teal-800" id="btnAgregar">Agregar</button>
+        </div>
+        <p id="mensaje" class="mt-2 min-h-5 text-sm text-rose-600" aria-live="polite"></p>
+        <ul id="listaCompras" class="mt-5 divide-y divide-slate-100"></ul>
+    </section>
+</main>
 </body>
 </html>

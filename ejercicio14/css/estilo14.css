@@ -1,0 +1,18 @@
+.error:empty,
+.alerta-presupuesto:empty {
+	display: none;
+}
+
+.error {
+	color: #e11d48;
+}
+
+.alerta-presupuesto,
+.negativo {
+	color: #be123c;
+}
+
+#listaGastos li {
+	padding: 0.75rem 0;
+	color: #334155;
+}

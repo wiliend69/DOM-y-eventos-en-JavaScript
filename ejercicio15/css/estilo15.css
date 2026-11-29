@@ -1,0 +1,105 @@
+.filtros button {
+	border: 1px solid #cbd5e1;
+	background: #fff;
+	color: #475569;
+}
+
+.filtros button:hover {
+	background: #f8fafc;
+}
+
+.filtros button.activo {
+	border-color: #0f766e;
+	background: #0f766e;
+	color: #fff;
+}
+
+.tarea {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	border: 1px solid #e2e8f0;
+	border-radius: 0.625rem;
+	padding: 1rem;
+}
+
+.tarea.completada .texto-tarea {
+	color: #64748b;
+	text-decoration: line-through;
+}
+
+.texto-tarea {
+	overflow-wrap: anywhere;
+	font-weight: 600;
+}
+
+.etiqueta {
+	display: inline-block;
+	margin: 0.35rem 0 0 0.5rem;
+	border-radius: 9999px;
+	padding: 0.15rem 0.5rem;
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: capitalize;
+}
+
+.prioridad-baja {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.prioridad-media {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.prioridad-alta {
+	background: #ffe4e6;
+	color: #9f1239;
+}
+
+.acciones {
+	display: flex;
+	flex-shrink: 0;
+	gap: 0.5rem;
+}
+
+.acciones button {
+	border: 1px solid #cbd5e1;
+	border-radius: 0.5rem;
+	padding: 0.5rem 0.75rem;
+	color: #334155;
+	font-size: 0.875rem;
+	font-weight: 600;
+}
+
+.acciones button:first-child {
+	border-color: #0f766e;
+	background: #0f766e;
+	color: #fff;
+}
+
+.acciones button:disabled {
+	cursor: default;
+	opacity: 0.65;
+}
+
+.acciones button:last-child:hover {
+	background: #f8fafc;
+}
+
+.error:empty {
+	display: none;
+}
+
+.error {
+	color: #e11d48;
+}
+
+@media (max-width: 520px) {
+	.tarea {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+}
