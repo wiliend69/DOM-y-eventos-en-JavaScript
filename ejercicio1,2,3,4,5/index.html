@@ -1,53 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/estilos.css">
     <script src="js/app.js" defer></script>
     <title>Ejercicio Dom del 1 al 5</title>
 </head>
-<body>
-    <form id="saludo">
-        <label for="nombre">Ingresa tu nombre</label>
-        <input type="text" name="nombre" id="nombre" required>
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+<main class="mx-auto max-w-3xl space-y-6 px-4 py-10 sm:px-6">
+  <header class="border-b border-slate-200 pb-5">
+    <p class="text-sm font-semibold uppercase tracking-wide text-teal-700">Práctica de JavaScript</p>
+    <h1 class="mt-2 text-3xl font-bold text-slate-900">Ejercicios del DOM 1 al 5</h1>
+  </header>
 
-        <button type="button">Saluda</button>
+  <section class="space-y-7 rounded-xl bg-white p-5 shadow-sm sm:p-7">
+    <form id="saludo" class="grid gap-3">
+      <label for="nombre" class="text-sm font-semibold">Ingresa tu nombre</label>
+      <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="text" name="nombre" id="nombre" required>
+      <button class="w-fit rounded-lg bg-teal-700 px-4 py-2.5 font-semibold text-white hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2" type="button">Saluda</button>
     </form>
 
-<p id="mensaje"></p>
-<br>
+    <p id="mensaje" class="min-h-6 text-teal-700" aria-live="polite"></p>
 
-<span>numero:<p id="num"></p></span>
-<button type="button" id="sumar">Sumar Clic</button>
-<button type="button" id="reiniciar">Reiniciar</button><br>
+    <div class="grid gap-3 border-t border-slate-100 pt-6">
+      <p class="text-sm font-semibold text-slate-600">Contador <strong id="num" class="ml-2 text-2xl text-slate-900">0</strong></p>
+      <div class="flex flex-wrap gap-2">
+        <button class="rounded-lg bg-teal-700 px-4 py-2 font-semibold text-white hover:bg-teal-800" type="button" id="sumar">Sumar clic</button>
+        <button class="rounded-lg border border-slate-300 px-4 py-2 font-semibold text-slate-700 hover:bg-slate-50" type="button" id="reiniciar">Reiniciar</button>
+      </div>
+    </div>
 
+    <div class="grid gap-3 border-t border-slate-100 pt-6">
+      <label for="texto" class="text-sm font-semibold">Escribe tu publicación</label>
+      <textarea class="w-full resize-y rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" name="" id="texto" rows="4"></textarea>
+      <h2 class="font-semibold text-slate-900">Vista previa</h2>
+      <p id="vista" class="min-h-10 whitespace-pre-wrap rounded-lg bg-slate-50 p-3 text-slate-700"></p>
+    </div>
 
-<label for="texto">Escribe tu publicacion</label>
-<textarea name="" id="texto" rows="4" cols="40"></textarea>
+    <div class="grid gap-4 border-t border-slate-100 pt-6">
+      <div id="miCard" class="w-full rounded-lg border border-slate-200 bg-slate-50 p-5">
+        <h3 class="font-semibold text-slate-900">Vista previa de publicación</h3>
+        <p class="mt-2 text-sm text-slate-600">Este fondo cambia sin afectar el resto de la página.</p>
+      </div>
+      <label for="color" class="text-sm font-semibold">Color de fondo</label>
+      <select class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5" id="color">
+        <option value="Pink">Rosa</option>
+        <option value="blue">Azul</option>
+        <option value="green">Verde</option>
+        <option value="Yellow">Amarillo</option>
+      </select>
+    </div>
 
-<h2>Vista previa:</h2>
-<p id="vista"></p><br>
-
-<div id="miCard" style="border: 1px solid #ccc; padding: 20px; width: 300px; margin-top: 15px; border-radius: 8px;">
-  <h3>Vista previa de publicación</h3>
-  <p>Este fondo cambia sin afectar el resto de la página.</p>
-</div>
-
-<select id="color">
-  <option value="Pink">Rosa</option>
-  <option value="blue">Azul</option>
-  <option value="green">Verde</option>
-  <option value="Yellow">Amarillo</option>
-</select>
-<br>
-
-    <input type="text" id="input-tarea" placeholder="Escribe una tarea">
-
-    <p id="resultado"></p>
-<br>
-
-
-
-
+    <div class="grid gap-3 border-t border-slate-100 pt-6">
+      <label for="input-tarea" class="text-sm font-semibold">Prueba de teclado</label>
+      <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="text" id="input-tarea" placeholder="Escribe una tarea y pulsa Enter">
+      <p id="resultado" class="min-h-6 text-sm text-slate-700" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
 </body>
 </html>

@@ -1,28 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/estilo11.css">
     <script src="./js/ejercicio11.js" defer></script>
     <title>formulario de registro</title>
 </head>
-<body>
-    <form id="formularioRegistro" novalidate>
-        <label for="nombre">Nombre</label>
-        <input type="text" id="nombre" placeholder="Tu nombre">
-        <p id="errorNombre" class="error"></p>
-
-        <label for="correo">Correo</label>
-        <input type="email" id="correo" placeholder="correo@ejemplo.com">
-        <p id="errorCorreo" class="error"></p>
-
-        <label for="edad">Edad</label>
-        <input type="number" id="edad" placeholder="18">
-        <p id="errorEdad" class="error"></p>
-
-        <button type="submit">Registrarme</button>
-    </form>
-
-    <p id="mensajeExito" class="exito"></p>
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+<main class="mx-auto max-w-lg px-4 py-12 sm:px-6">
+    <section class="rounded-xl bg-white p-6 shadow-sm sm:p-8">
+        <p class="text-sm font-semibold uppercase tracking-wide text-teal-700">Nuevo usuario</p>
+        <h1 class="mt-2 text-3xl font-bold text-slate-900">Formulario de registro</h1>
+        <form id="formularioRegistro" class="mt-7 grid gap-4" novalidate>
+            <div class="grid gap-2">
+                <label for="nombre" class="text-sm font-semibold">Nombre</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="text" id="nombre" placeholder="Tu nombre" autocomplete="name">
+                <p id="errorNombre" class="error text-sm" aria-live="polite"></p>
+            </div>
+            <div class="grid gap-2">
+                <label for="correo" class="text-sm font-semibold">Correo</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="email" id="correo" placeholder="correo@ejemplo.com" autocomplete="email">
+                <p id="errorCorreo" class="error text-sm" aria-live="polite"></p>
+            </div>
+            <div class="grid gap-2">
+                <label for="edad" class="text-sm font-semibold">Edad</label>
+                <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="number" id="edad" placeholder="18" min="1">
+                <p id="errorEdad" class="error text-sm" aria-live="polite"></p>
+            </div>
+            <button class="mt-2 rounded-lg bg-teal-700 px-4 py-3 font-semibold text-white hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2" type="submit">Registrarme</button>
+        </form>
+        <p id="mensajeExito" class="exito mt-4 text-sm font-semibold" aria-live="polite"></p>
+    </section>
+</main>
 </body>
 </html>

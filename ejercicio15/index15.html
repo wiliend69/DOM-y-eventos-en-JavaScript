@@ -1,33 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/estilo15.css">
     <script src="./js/ejercicio15.js" defer></script>
     <title>gestor de tareas</title>
 </head>
-<body>
-    <div class="formulario">
-        <input type="text" id="inputTarea" placeholder="Nueva tarea...">
-        <select id="selectPrioridad">
-            <option value="baja">Baja</option>
-            <option value="media" selected>Media</option>
-            <option value="alta">Alta</option>
-        </select>
-        <button id="btnAgregar">Agregar tarea</button>
-    </div>
-
-    <p id="mensajeError" class="error"></p>
-
-    <p>Tareas pendientes: <strong id="contadorPendientes">0</strong></p>
-
-    <!-- Reto extra: filtros de estado -->
-    <div class="filtros">
-        <button data-filtro="todas" class="activo">Todas</button>
-        <button data-filtro="pendientes">Pendientes</button>
-        <button data-filtro="completadas">Completadas</button>
-    </div>
-
-    <ul id="listaTareas"></ul>
+<body class="min-h-screen bg-slate-100 text-slate-800 antialiased">
+<main class="mx-auto max-w-3xl px-4 py-10 sm:px-6">
+    <section class="rounded-xl bg-white p-5 shadow-sm sm:p-7">
+        <p class="text-sm font-semibold uppercase tracking-wide text-teal-700">Organización diaria</p>
+        <h1 class="mt-2 text-3xl font-bold text-slate-900">Gestor de tareas</h1>
+        <div class="formulario mt-6 grid gap-3 sm:grid-cols-[1fr_9rem_auto]">
+            <input class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-teal-600 focus:ring-2 focus:ring-teal-100" type="text" id="inputTarea" placeholder="Nueva tarea...">
+            <select class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5" id="selectPrioridad">
+                <option value="baja">Prioridad baja</option>
+                <option value="media" selected>Prioridad media</option>
+                <option value="alta">Prioridad alta</option>
+            </select>
+            <button class="rounded-lg bg-teal-700 px-4 py-2.5 font-semibold text-white hover:bg-teal-800" id="btnAgregar">Agregar</button>
+        </div>
+        <p id="mensajeError" class="error mt-2 min-h-5 text-sm" aria-live="polite"></p>
+        <p class="mt-4 rounded-lg bg-slate-50 px-4 py-3 text-sm text-slate-600">Tareas pendientes: <strong id="contadorPendientes" class="ml-1 text-slate-900">0</strong></p>
+        <div class="filtros mt-5 flex flex-wrap gap-2" role="group" aria-label="Filtrar tareas">
+            <button data-filtro="todas" class="activo rounded-lg px-3 py-2 text-sm font-semibold">Todas</button>
+            <button data-filtro="pendientes" class="rounded-lg px-3 py-2 text-sm font-semibold">Pendientes</button>
+            <button data-filtro="completadas" class="rounded-lg px-3 py-2 text-sm font-semibold">Completadas</button>
+        </div>
+        <ul id="listaTareas" class="mt-4 grid gap-3"></ul>
+    </section>
+</main>
 </body>
 </html>

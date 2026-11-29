@@ -1,0 +1,12 @@
+#listaCompras li {
+	padding: 0.875rem 0;
+	color: #334155;
+}
+
+#listaCompras:empty::before {
+	display: block;
+	padding: 1rem 0;
+	color: #64748b;
+	content: "Tus productos aparecerán aquí.";
+	font-size: 0.875rem;
+}

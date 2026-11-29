@@ -1,0 +1,12 @@
+.error:empty,
+.exito:empty {
+	display: none;
+}
+
+.error {
+	color: #e11d48;
+}
+
+.exito {
+	color: #047857;
+}
