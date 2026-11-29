@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/ejercicio15.js" defer></script>
+    <title>gestor de tareas</title>
+</head>
+<body>
+    <div class="formulario">
+        <input type="text" id="inputTarea" placeholder="Nueva tarea...">
+        <select id="selectPrioridad">
+            <option value="baja">Baja</option>
+            <option value="media" selected>Media</option>
+            <option value="alta">Alta</option>
+        </select>
+        <button id="btnAgregar">Agregar tarea</button>
+    </div>
+
+    <p id="mensajeError" class="error"></p>
+
+    <p>Tareas pendientes: <strong id="contadorPendientes">0</strong></p>
+
+    <!-- Reto extra: filtros de estado -->
+    <div class="filtros">
+        <button data-filtro="todas" class="activo">Todas</button>
+        <button data-filtro="pendientes">Pendientes</button>
+        <button data-filtro="completadas">Completadas</button>
+    </div>
+
+    <ul id="listaTareas"></ul>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/ejercicio14.js" defer></script>
+    <title>Calculadora de presupuesto</title>
+</head>
+<body>
+    <div class="bloque">
+        <label for="presupuestoInicial">Presupuesto inicial ($)</label>
+        <input type="number" id="presupuestoInicial" min="0" step="any" placeholder="Ej. 50000">
+    </div>
+
+    <div class="bloque">
+        <label for="nombreGasto">Nombre del gasto</label>
+        <input type="text" id="nombreGasto" placeholder="Ej. Transporte">
+
+        <label for="valorGasto">Valor del gasto ($)</label>
+        <input type="number" id="valorGasto" min="0" step="any" placeholder="Ej. 5000">
+
+        <button id="btnAgregarGasto">Agregar gasto</button>
+        <p id="mensajeError" class="error"></p>
+    </div>
+
+    <div class="bloque">
+        <h3>Resumen</h3>
+        <p>Presupuesto inicial: $<span id="resumenInicial">0</span></p>
+        <p>Total gastado: $<span id="resumenGastado">0</span></p>
+        <p>Dinero restante: $<span id="resumenRestante">0</span></p>
+        <p id="avisoPresupuesto" class="alerta-presupuesto"></p>
+
+        <h3>Lista de gastos</h3>
+        <ul id="listaGastos"></ul>
+    </div>
+</body>
+</html>
